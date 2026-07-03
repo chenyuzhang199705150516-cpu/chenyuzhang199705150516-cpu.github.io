@@ -6,9 +6,9 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "张金权"
-description              : "宽禁带半导体"
-repository               : "chenyuzhang199705150516-cpu.github.io"
+title                    : "Jinquan Zhang"
+description              : "Wide-Bandgap Semiconductors"
+repository               : "chenyuzhang199705150516-cpu/chenyuzhang199705150516-cpu.github.io"
 google_scholar_stats_use_cdn : false
 
 # google analytics
@@ -21,23 +21,23 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "张金权"
+  name             : "Jinquan Zhang"
   avatar           : "images/academic.png"
-  bio              : "湖北大学"
-  location         : "湖北 武汉"
+  bio              : "Hubei University"
+  location         : "Wuhan, Hubei, China"
   employer         : #"Hefei General Machinery Research Institute"
-  pubmed           : 
+  pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=W1ZmLqgAAAAJ&hl=en"
   email            : "chenyuzhang199705150516@gmail.com"
   researchgate     : "https://www.researchgate.net/profile/Zhang-Jinquan-4"
-  uri              : 
+  uri              :
   bitbucket        :
   codepen          :
   dribbble         :
   flickr           :
   facebook         :
   foursquare       :
-  github           : "chenyuzhang1997051505156-cpu"
+  github           : "chenyuzhang199705150516-cpu"
   google_plus      :
   keybase          :
   instagram        :
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          :
   vine             :
   weibo            :
   xing             :
