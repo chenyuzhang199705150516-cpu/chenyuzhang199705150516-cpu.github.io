@@ -1,5 +1,5 @@
 # main links links
-main:
+zh:
   - title: "简介"
     url: "/zh-cn/#about-me"
 
@@ -17,3 +17,22 @@ main:
 
   - title: "工作实习"
     url: "/zh-cn/#-gzsx"
+
+en:
+  - title: "About"
+    url: "/#about-me"
+
+  - title: "Education"
+    url: "/#education"
+
+  - title: "Publications"
+    url: "/#publications"
+
+  - title: "Honors"
+    url: "/#honors"
+
+  - title: "Conferences"
+    url: "/#conferences"
+
+  - title: "Experience"
+    url: "/#experience"
